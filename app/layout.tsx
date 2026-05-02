@@ -10,8 +10,31 @@ const notoSansKr = Noto_Sans_KR({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://pkny.vercel.app"),
   title: "Wedding Invitation",
-  description: "Invitation to our wedding",
+  description: "저희 두 사람의 결혼식에 초대합니다.",
+  openGraph: {
+    title: "Wedding Invitation",
+    description: "저희 두 사람의 결혼식에 초대합니다.",
+    url: "/",
+    siteName: "Wedding Invitation",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 798,
+        alt: "Wedding Invitation",
+      },
+    ],
+    locale: "ko_KR",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wedding Invitation",
+    description: "저희 두 사람의 결혼식에 초대합니다.",
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function RootLayout({
