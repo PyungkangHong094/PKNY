@@ -114,7 +114,7 @@ export function EnvelopeIntro() {
 
                 {/* === Bottom Flap === */}
                 <div
-                    className="absolute inset-0 flex items-end justify-center pb-12 z-[5]"
+                    className="absolute inset-0 flex items-end justify-center pb-28 sm:pb-32 z-[5]"
                     style={{
                         background: "linear-gradient(155deg, #4a6136 0%, #56703f 45%, #3f5430 100%)",
                         clipPath: "polygon(0 100%, 50% 55%, 100% 100%)",
@@ -732,7 +732,7 @@ export function EnvelopeIntro() {
 
             {/* Instruction text */}
             {!isOpen && (
-                <div className="absolute bottom-12 sm:bottom-20 text-[#a3b893] text-[13px] animate-pulse tracking-[0.35em] font-light opacity-90">
+                <div className="absolute bottom-6 sm:bottom-10 text-[#a3b893] text-[13px] animate-pulse tracking-[0.35em] font-light opacity-90">
                     봉투의 씰을 터치해 주세요
                 </div>
             )}
